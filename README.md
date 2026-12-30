@@ -1,4 +1,4 @@
-# WealthMap — Proactive Personal Financial Decision-Support and Risk Prediction System
+#   WealthMap — Proactive Personal Financial Decision-Support and Risk Prediction System
 
 > **Full Technical Reference Document**  
 > Prepared for IEEE Research Paper Documentation  
