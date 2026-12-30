@@ -19,6 +19,9 @@ dotenv.config();
 const app = express();
 const PORT = process.env.PORT ?? 5000;
 
+// Render runs the app behind a proxy. This lets the rate limiter see each user's IP.
+app.set("trust proxy", 1);
+
 // ── Middleware ─────────────────────────────────────────────────────────────────
 app.use(cors({
   origin: true,
